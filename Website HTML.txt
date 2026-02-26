@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Zest & Nest | Modern Interior Studio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">Zest & Nest</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#collections">Collections</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Elevate Your Living Experience</h1>
+        <p>Luxury Curtains • Designer Wallpapers • Custom Furnishings</p>
+        <a href="#contact" class="btn">Book a Consultation</a>
+    </div>
+</section>
+
+<section id="about" class="section light">
+    <h2>About Us</h2>
+    <p>
+        Zest & Nest is a modern furnishing studio delivering elegant,
+        customized interior solutions for homes and commercial spaces.
+        We blend creativity with comfort to craft beautiful environments.
+    </p>
+</section>
+
+<section id="collections" class="section">
+    <h2>Our Collections</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Premium Curtains</h3>
+            <p>Soft textures, luxury fabrics, modern styles.</p>
+        </div>
+        <div class="card">
+            <h3>Designer Wallpapers</h3>
+            <p>Elegant patterns that transform walls beautifully.</p>
+        </div>
+        <div class="card">
+            <h3>Custom Furnishings</h3>
+            <p>Tailor-made solutions crafted for your space.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Let’s Design Your Dream Space</h2>
+    <a href="#contact" class="btn">Get Started</a>
+</section>
+
+<section id="contact" class="section light">
+    <h2>Contact Us</h2>
+    <p>Email: info@zestandnest.in</p>
+    <p>Phone: +91 98765 43210</p>
+</section>
+
+<footer>
+    <p>© 2026 Zest & Nest. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
